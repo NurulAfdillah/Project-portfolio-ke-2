@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <!-- Meta Charset & Viewport (Sudah Ada) -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- Title -->
+        <title>Portofolio</title>
+
+        <!-- ========== ACCESSIBILITY ========== -->
+        <!-- Meta Description - Penting untuk SEO & Aksesibilitas -->
+        <meta
+        name="description"
+        content="Portofolio profesional saya - Menampilkan proyek, keterampilan, dan pengalaman dalam pengembangan web dan desain."
+        />
+
+        <!-- Theme Color - Warna browser di mobile -->
+        <meta name="theme-color" content="#ffffff" />
+
+        <!-- ========== SEO (Search Engine Optimization) ========== -->
+        <!-- Canonical URL - Mencegah konten duplikat -->
+        <link rel="canonical" href="https://yourwebsite.com/" />
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link rel="icon" type="image/png" href="favicon.png" />
+
+        <!-- Open Graph - Untuk preview saat share di media sosial -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Portofolio - Nama Anda" />
+        <meta
+        property="og:description"
+        content="Portofolio profesional saya - Menampilkan proyek, keterampilan, dan pengalaman dalam pengembangan web dan desain."
+        />
+        <meta property="og:image" content="https://yourwebsite.com/og-image.jpg" />
+        <meta property="og:url" content="https://yourwebsite.com/" />
+
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Portofolio - Nama Anda" />
+        <meta
+        name="twitter:description"
+        content="Portofolio profesional saya - Menampilkan proyek, keterampilan, dan pengalaman dalam pengembangan web dan desain."
+        />
+        <meta name="twitter:image" content="https://yourwebsite.com/og-image.jpg" />
+
+        <!-- Robots - Untuk mengontrol crawling -->
+        <meta name="robots" content="index, follow" />
+
+        <!-- ========== PERFORMANCE ========== -->
+        <!-- Preconnect - Untuk koneksi lebih cepat ke external resources -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <!-- DNS Prefetch - Resolusi DNS lebih cepat -->
+        <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+        <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+
+        <!-- TailwindCSS CLI -->
+        <link rel="stylesheet" href="style.css" />
+
+        <!-- Link Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+        <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(45px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+      </style>
+    </head>
+
+    <body>   
+        <div class="w-full mx-auto">
+            <!-- ========== HEADER / NAVBAR START ========== -->
+            <header class="fixed top-0 right-0 left-0 z-50 w-full backdrop-blur-md">
+                <div class="container mx-auto py-3 px-5">
+                    <div class="flex justify-between items-center">
+                        <a href="/" aria-label="Main logo - Kembali ke section home" class="w-1/2 text-md md:text-xl font-extrabold">PORTFOLIO</a>
+                                
+                        <nav aria-label="Main navigation" class="hidden w-1/2 md:flex">
+                            <ul class="w-full flex justify-around">
+                                <li><a href="#home" class="font-semibold hover:text-cyan-700">Home</a></li>
+                                <li><a href="#about" class="font-semibold hover:text-cyan-700">About</a></li>
+                                <li><a href="#project" class="font-semibold hover:text-cyan-700">Project</a></li>
+                                <li><a href="#contact" class="font-semibold hover:text-cyan-700">Contact</a></li>
+                            </ul>  
+                        </nav>
+
+                        <button id="humburger" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-9 w-9 md:hidden">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-6 w-6 text-black" aria-hidden="true">
+                                <path d="M4 12h16"></path>
+                                <path d="M4 18h16"></path>
+                                <path d="M4 6h16"></path>
+                            </svg>
+                        </button>   
+                    </div>
+                </div>
+            </header>
+            <!-- ========== HEADER / NAVBAR END ========== -->
+
+            <!-- ========== MAIN CONTENT START ========== -->
+            <main id="main-content" class="p-8">  
+                <!-- ========== SECTION HOME START ========== -->
+                <section id="home" class="container min-h-screen mx-auto flex justify-center items-center">
+                    <div class="text-center py-20">
+
+                        <!-- Text section home -->
+                        <div>
+                            <span class="inline-block px-4 py-2 bg-cyan-100 text-cyan-700 rounded-full text-sm font-medium animate-[fadeIn_0.95s_ease-out_1s_forwards]">Welcome to my portfolio</span>
+                            <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold text-gray-900 mb-6 animate-[fadeIn_0.95s_ease-out_1s_forwards]">Alex Morgan</h1>
+                            <h2 class="text-2xl md:text-3xl text-cyan-600 font-semibold mb-1 animate-[fadeIn_0.95s_ease-out_1s_forwards]">Creative Designer</h3>
+                            <h2 class="text-xl md:text-2xl text-gray-600 font-light animate-[fadeIn_0.95s_ease-out_1s_forwards]">Crafting Digital Experiences</h3>
+                            <p class="text-lg text-gray-600 mt-2.5 mb-10 max-w-2xl animate-[fadeIn_0.95s_ease-out_1s_forwards]">UI/UX Designer specializing in creating intuitive, beautiful, and user-centered digital products.</p>
+                        </div>
+
+                        <!-- Button section home -->
+                        <div class=" flex flex-col sm:flex-row justify-center items-center gap-4 animate-[fadeIn_0.95s_ease-out_0.8s_forwards]">
+
+                            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 shadow h-10 rounded-md bg-cyan-600 hover:bg-cyan-700 text-white px-8 py-6 text-lg cursor-pointer">
+                                View My Work 
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 group-hover:translate-x-1 transition-transform" aria-hidden="true">
+                                    <path d="M5 12h14"></path>
+                                    <path d="m12 5 7 7-7 7"></path>
+                                </svg>
+                            </button>
+
+                            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 shadow-sm hover:bg-accent h-10 rounded-md border-2 border-gray-300 hover:border-cyan-600 hover:text-cyan-600 px-8 py-6 text-lg">
+                                Get In Touch
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download ml-2" aria-hidden="true" x-file-name="Hero" x-line-number="69" x-column="14" x-component="Download" x-id="Hero_69_14" x-dynamic="false">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="mt-20 animate-[fadeIn_0.6s_ease-out_1s_forwards]">
+                            <div class="inline-flex flex-col items-center">
+                                <span class="text-sm text-gray-500 mb-2">Scroll to explore</span>
+                                <div class="w-6 h-10 border-2 border-gray-300 rounded-full flex items-start justify-center p-2" >
+                                    <div class="w-1 h-3 bg-cyan-600 rounded-full animate-bounce"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ========== SECTION HOME END ========== -->
+
+                <!-- ========== SECTION ABOUT START ========== -->
+                <section id="about" class="py-24">
+                    <div class="container mx-auto">
+                        <div class="max-w-6xl mx-auto">
+                            <div class="text-center mb-16">
+                                <h2 class="text-5xl font-bold text-gray-900 mb-4">About Me</h2>
+                                <div class="w-20 h-1 bg-cyan-600 mx-auto"></div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-12 items-center">
+                                <div class="order-2 md:order-1">
+                                    <div class="relative group">
+                                        <div class="absolute -inset-4 bg-gradient-to-br from-cyan-400 to-blue-500 opacity-20 group-hover:opacity-30 rounded-2xl transition-opacity blur-xl"></div>
+                                        <img alt="Profile" class="relative w-full h-[500px] object-cover object-center rounded-2xl shadow-2xl" src="../img/foto-profil.jpg">
+                                    </div>
+                                </div>
+
+                                <div class="order-1 md:order-2 space-y-8">
+                                    <div>
+                                        <div class="flex items-center gap-3 mb-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles text-cyan-600" aria-hidden="true">
+                                                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                                <path d="M20 3v4"></path>
+                                                <path d="M22 5h-4"></path>
+                                                <path d="M4 17v2"></path>
+                                                <path d="M5 18H3"></path>
+                                            </svg>
+                                            
+                                            <h3 class="text-2xl font-bold text-gray-900">Who I Am</h3>
+                                        </div>
+
+                                        <p class="text-lg text-gray-600 leading-relaxed">I'm a passionate designer with 5+ years of experience in creating digital experiences that users love. My approach combines strategic thinking with creative execution to deliver designs that not only look beautiful but also solve real problems.</p>
+                                    </div>
+
+                                    <div>
+                                        <div class="flex items-center gap-3 mb-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target text-cyan-600" aria-hidden="true">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <circle cx="12" cy="12" r="6"></circle>
+                                                <circle cx="12" cy="12" r="2"></circle>
+                                            </svg>
+                                            <h3 class="text-2xl font-bold text-gray-900">My Philosophy</h3>
+                                        </div>
+                                        <p class="text-lg text-gray-600 leading-relaxed">Design is not just what it looks like and feels like. Design is how it works. I believe in creating meaningful experiences that bridge the gap between users and technology.</p>
+                                    </div>
+
+                                    <div class="pt-6">
+                                        <div class="flex items-center gap-3 mb-6">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart text-cyan-600" aria-hidden="true">
+                                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                                            </svg>
+                                            <h3 class="text-2xl font-bold text-gray-900">What I Love</h3>
+                                        </div>
+
+                                        <div class="flex flex-wrap gap-3">
+                                            <span class="px-4 py-2 bg-cyan-50 text-cyan-700 rounded-full text-sm font-medium hover:bg-cyan-100 transition-colors cursor-default">User Research</span>
+                                            <span class="px-4 py-2 bg-cyan-50 text-cyan-700 rounded-full text-sm font-medium hover:bg-cyan-100 transition-colors cursor-default">Visual Design</span>
+                                            <span class="px-4 py-2 bg-cyan-50 text-cyan-700 rounded-full text-sm font-medium hover:bg-cyan-100 transition-colors cursor-default">Prototyping</span>
+                                            <span class="px-4 py-2 bg-cyan-50 text-cyan-700 rounded-full text-sm font-medium hover:bg-cyan-100 transition-colors cursor-default">Problem Solving</span>
+                                            <span class="px-4 py-2 bg-cyan-50 text-cyan-700 rounded-full text-sm font-medium hover:bg-cyan-100 transition-colors cursor-default">Collaboration</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ========== SECTION ABOUT END ========== -->
+
+                <!-- ========== SECTION PROJECT START ========== -->
+                <section id="project">
+                    <div class="container mx-auto py-24">
+                        <div class="w-full text-center mb-10">
+                            <h2 class="text-5xl font-bold text-gray-900 mb-4 mx-auto">Projects</h2>
+                            <div class="w-20 h-1 bg-cyan-600 mx-auto"></div>
+
+                            <p class="mt-8 text-lg text-gray-600 max-w-2xl mx-auto">A selection of my recent work across various design disciplines</p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <!-- Card 1 Start -->
+                            <div class="group overflow-hidden rounded-xl bg-white shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 cursor-pointer">
+                                <div class="relative h-64 rounded-t-xl overflow-hidden bg-gray-100">
+                                    <img src="../img/photo1.jpeg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-linear-to-t from-gray-900 via-gray-900/50 to-transparent transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                                        <div class="absolute bottom-4 left-4 right-4 ">
+                                            <button class="inline-flex justify-center items-center px-3 w-full h-8 rounded-md whitespace-nowrap bg-white hover:bg-cyan-600 text-gray-900 hover:text-white group/btn cursor-pointer">View Project
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link ml-2 group-hover/btn:translate-x-1 transition-transform" aria-hidden="true">
+                                                    <path d="M15 3h6v6"></path>
+                                                    <path d="M10 14 21 3"></path>
+                                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>    
+    
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">Portfolio Website Redesign</h3>
+                                    <p class="text-gray-600 line-clamp-2 mb-4">Modern portfolio website with interactive elements and smooth animations</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Web Design</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Portfolio</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Interactive</span>
+                                    </div>       
+                                </div>
+                                
+                            </div>
+                            <!-- Card 1 End -->
+
+                            <!-- Card 2 Start -->
+                            <div class="group overflow-hidden rounded-xl bg-white shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 cursor-pointer">
+                                <div class="relative h-64 rounded-t-xl overflow-hidden bg-gray-100">
+                                    <img src="../img/photo2.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-linear-to-t from-gray-900 via-gray-900/50 to-transparent transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                                        <div class="absolute bottom-4 left-4 right-4">
+                                            <button class="inline-flex justify-center items-center px-3 w-full h-8 rounded-md whitespace-nowrap bg-white hover:bg-cyan-600 text-gray-900 hover:text-white group/btn cursor-pointer">View Project
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link ml-2 group-hover/btn:translate-x-1 transition-transform" aria-hidden="true">
+                                                    <path d="M15 3h6v6"></path>
+                                                    <path d="M10 14 21 3"></path>
+                                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>    
+    
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">SaaS Landing Page</h3>
+                                    <p class="text-gray-600 line-clamp-2 mb-4">High-converting landing page for B2B SaaS product with modern aesthetics</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Web Design</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Landing Page</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">SaaS</span>
+                                    </div>       
+                                </div>
+                                
+                            </div>
+                            <!-- Card 2 End -->
+
+                            <!-- Card 3 Start -->
+                            <div class="group overflow-hidden rounded-xl bg-white shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 cursor-pointer">
+                                <div class="relative h-64 rounded-t-xl overflow-hidden bg-gray-100">
+                                    <img src="../img/photo3.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-linear-to-t from-gray-900 via-gray-900/50 to-transparent transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                                        <div class="absolute bottom-4 left-4 right-4">
+                                            <button class="inline-flex justify-center items-center px-3 w-full h-8 rounded-md whitespace-nowrap bg-white hover:bg-cyan-600 text-gray-900 hover:text-white group/btn cursor-pointer">View Project
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link ml-2 group-hover/btn:translate-x-1 transition-transform" aria-hidden="true">
+                                                    <path d="M15 3h6v6"></path>
+                                                    <path d="M10 14 21 3"></path>
+                                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>    
+    
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">Brand Identity System</h3>
+                                    <p class="text-gray-600 line-clamp-2 mb-4">Complete brand identity with logo, color palette, and design guidelines</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Branding</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Logo Design</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Identity</span>
+                                    </div>       
+                                </div>
+                                
+                            </div>
+                            <!-- Card 3 End -->
+
+                            <!-- Card 4 Start -->
+                            <div class="group overflow-hidden rounded-xl bg-white shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 cursor-pointer">
+                                <div class="relative h-64 rounded-t-xl overflow-hidden bg-gray-100">
+                                    <img src="../img/photo4.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-linear-to-t from-gray-900 via-gray-900/50 to-transparent transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                                        <div class="absolute bottom-4 left-4 right-4">
+                                            <button class="inline-flex justify-center items-center px-3 w-full h-8 rounded-md whitespace-nowrap bg-white hover:bg-cyan-600 text-gray-900 hover:text-white group/btn cursor-pointer">View Project
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link ml-2 group-hover/btn:translate-x-1 transition-transform" aria-hidden="true">
+                                                    <path d="M15 3h6v6"></path>
+                                                    <path d="M10 14 21 3"></path>
+                                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>    
+    
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">E-Commerce Mobile App</h3>
+                                    <p class="text-gray-600 line-clamp-2 mb-4">Modern shopping app with intuitive navigation and seamless checkout experience</p>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">UI Design</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">Mobile</span>
+                                        <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-md">E-commerce</span>
+                                    </div>       
+                                </div>
+                                
+                            </div>
+                            <!-- Card 4 End -->
+                        </div>
+                    </div>
+                </section>
+                <!-- ========== SECTION PROJECT END ========== -->
+
+                <!-- ========== SECTION CONTACT START ========== -->
+                <section id="contact">
+                    <div class="container mx-auto py-24">
+                        <div class="w-full text-center mb-10">
+                            <h2 class="text-5xl font-bold text-gray-900 mb-4 mx-auto">Let's Work Together</h2>
+                            <div class="w-20 h-1 bg-cyan-600 mx-auto"></div>
+
+                            <p class="mt-8 text-lg text-gray-600 max-w-2xl mx-auto">Have a project in mind? Let's create something amazing together.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <div class="mb-8">
+                                <h3 class="text-3xl font-bold text-gray-900 mb-4">Get In Touch</h3>
+                                <p class="mt-8 text-lg text-gray-600 max-w-2xl">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                            </div>
+
+                            <div class="space-y-4 mb-8">
+                                <div class="flex items-center gap-4 group">
+
+                                    <div class="p-3 bg-cyan-100 rounded-lg group-hover:bg-cyan-600 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail text-cyan-600 group-hover:text-white transition-colors" aria-hidden="true">
+                                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                        </svg>
+                                    </div>
+
+                                    <div>
+                                        <p class="text-sm text-gray-500">Email</p>
+                                        <a href="mailto:alex.morgan@email.com" class="text-gray-900 hover:text-cyan-600 font-medium">alex.morgan@email.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-4 group">
+                                    <div class="p-3 bg-cyan-100 rounded-lg group-hover:bg-cyan-600 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone text-cyan-600 group-hover:text-white transition-colors" aria-hidden="true">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                    <div>
+                                        <p class="text-sm text-gray-500">Phone</p>
+                                        <a href="tel:+1 (555) 123-4567" class="text-gray-900 hover:text-cyan-600 font-medium">+1 (555) 123-4567</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-4 group">
+                                    <div class="p-3 bg-cyan-100 rounded-lg group-hover:bg-cyan-600 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin text-cyan-600 group-hover:text-white transition-colors" aria-hidden="true">
+                                            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    
+                                    <div>
+                                        <p class="text-sm text-gray-500">Location</p>
+                                        <p class="text-gray-900 font-medium">San Francisco, CA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-4">Follow Me</h4>
+                                <div class="flex gap-3">
+                                    <a href="#" class="p-3 bg-white border-2 border-gray-200 rounded-lg hover:border-cyan-600 hover:bg-cyan-600 group transition-all" aria-label="Behance">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-600 group-hover:text-white transition-colors">
+                                            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                                            <line x1="7" y1="2" x2="7" y2="22"></line>
+                                            <line x1="17" y1="2" x2="17" y2="22"></line>
+                                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                                            <line x1="2" y1="7" x2="7" y2="7"></line>
+                                            <line x1="2" y1="17" x2="7" y2="17"></line>
+                                            <line x1="17" y1="17" x2="22" y2="17"></line>
+                                            <line x1="17" y1="7" x2="22" y2="7"></line>
+                                        </svg>
+                                    </a>
+                                    
+                                    <a href="#" class="p-3 bg-white border-2 border-gray-200 rounded-lg hover:border-cyan-600 hover:bg-cyan-600 group transition-all" aria-label="Dribbble">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-600 group-hover:text-white transition-colors">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.25m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"></path>
+                                        </svg>
+                                    </a>
+                                    
+                                    <a href="#" class="p-3 bg-white border-2 border-gray-200 rounded-lg hover:border-cyan-600 hover:bg-cyan-600 group transition-all" aria-label="LinkedIn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin text-gray-600 group-hover:text-white transition-colors" aria-hidden="true">
+                                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                            <rect width="4" height="12" x="2" y="9"></rect>
+                                            <circle cx="4" cy="4" r="2"></circle>
+                                        </svg>
+                                    </a>
+                                    
+                                    <a href="#" class="p-3 bg-white border-2 border-gray-200 rounded-lg hover:border-cyan-600 hover:bg-cyan-600 group transition-all" aria-label="Instagram">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram text-gray-600 group-hover:text-white transition-colors" aria-hidden="true">
+                                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        
+                        <div class="p-8 rounded-2xl shadow-2xl">
+                            <form class="space-y-10" action="">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2 cursor-pointer" for="name">Your Name</label>
+                                    <input type="text" class="flex h-9 rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm w-full cursor-pointer" id="name" placeholder="Nurul">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2 cursor-pointer" for="email">Email</label>
+                                    <input class="flex h-9 rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm w-full cursor-pointer" type="email" id="email" placeholder="Nurul@gmail.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2 cursor-pointer" for="message">Message</label>
+                                    <textarea id="message" class="flex min-h-[60px] rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-sm placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm w-full resize-none cursor-pointer"  name="message" required="" placeholder="Tell me about your project..." rows="5"></textarea>
+                                </div>
+
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 shadow h-9 px-4 w-full bg-cyan-600 hover:bg-cyan-700 text-white py-6 text-lg group cursor-pointer" type="submit">Send Message
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send ml-2 group-hover:translate-x-1 transition-transform" aria-hidden="true">
+                                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path>
+                                        <path d="m21.854 2.147-10.94 10.939"></path>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+                <!-- ========== SECTION CONTACT END ========== -->
+
+                <footer class="mt-24 pt-8 border-t border-gray-200">
+                    <div class="container mx-auto px-6">
+                        <div class="text-center text-gray-600">
+                            <p>© 2026 SNARPROJECT . Designed &amp; Built with passion.</p>
+                        </div>
+                    </div>
+                </footer>
+            </main>
+            <!-- ========== MAIN CONTENT END ========== -->
+        </div>
+    </body>
+</html>
